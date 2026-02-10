@@ -1,1 +1,1 @@
-See wiki for instructions: https://github.com/UCSC-CSE-114A/03-env/wiki/README
+See wiki for instructions: https://github.com/ucsc-cse114a-01-sp25/03-env/wiki/README

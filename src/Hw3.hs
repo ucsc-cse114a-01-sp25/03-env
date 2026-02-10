@@ -6,6 +6,8 @@
      See the README for instructions.
  -}
 
+{- HLINT ignore -}
+
 module Hw3 where
 
 import Prelude hiding (lookup)
